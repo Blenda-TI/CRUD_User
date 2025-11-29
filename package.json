@@ -1,7 +1,7 @@
 {
   "name": "usuario_crud",
   "version": "1.0.0",
-  "description": "",
+  "description": "Projeto CRUD de usuários",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -10,18 +10,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/leonardo-figueira/crud_produtos.git"
+    "url": "git+https://github.com/Blenda-TI/CRUD_User.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["crud", "usuarios", "nodejs", "express"],
+  "author": "Blenda",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/leonardo-figueira/crud_produtos/issues"
+    "url": "https://github.com/Blenda-TI/CRUD_User/issues"
   },
-  "homepage": "https://github.com/leonardo-figueira/crud_produtos#readme",
+  "homepage": "https://github.com/Blenda-TI/CRUD_User#readme",
   "dependencies": {
     "express": "^5.1.0",
     "nodemon": "^3.1.10",
     "sqlite3": "^5.1.7"
   }
 }
+
